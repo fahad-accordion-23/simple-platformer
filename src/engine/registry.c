@@ -54,7 +54,8 @@ void Registry_AddPlayerInput(Registry* reg, Entity entity)
     reg->inputs[entity].jump  = false;
 }
 
-void Registry_AddSprite(Registry* reg, Entity entity, float r, float g, float b, float a, float width, float height)
+void Registry_AddSprite(Registry* reg, Entity entity, uint8_t r, uint8_t g, uint8_t b, uint8_t a, float width,
+                        float height)
 {
     reg->signatures[entity] |= COMP_SPRITE;
     reg->sprites[entity].r      = r;

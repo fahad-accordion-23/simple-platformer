@@ -17,4 +17,13 @@ set(SOURCES
 
 add_executable(PlayGame ${SOURCES})
 
+target_compile_options(PlayGame PRIVATE
+    -Wall
+    -Wextra
+    -Wpedantic
+    -Wconversion
+    -Wsign-conversion
+    -Werror
+)
+
 target_link_libraries(PlayGame PRIVATE SDL3::SDL3)

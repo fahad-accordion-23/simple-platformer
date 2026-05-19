@@ -43,7 +43,7 @@ void Engine_Shutdown(EngineState* engine)
 void Engine_Tick(EngineState* engine)
 {
     Uint64 current_time = SDL_GetPerformanceCounter();
-    engine->dt          = (current_time - engine->last_time) / (float) SDL_GetPerformanceFrequency();
+    engine->dt          = (float) (current_time - engine->last_time) / (float) SDL_GetPerformanceFrequency();
     engine->last_time   = current_time;
 }
 
