@@ -53,3 +53,14 @@ void Registry_AddPlayerInput(Registry* reg, Entity entity)
     reg->inputs[entity].right = false;
     reg->inputs[entity].jump  = false;
 }
+
+void Registry_AddSprite(Registry* reg, Entity entity, float r, float g, float b, float a, float width, float height)
+{
+    reg->signatures[entity] |= COMP_SPRITE;
+    reg->sprites[entity].r      = r;
+    reg->sprites[entity].g      = g;
+    reg->sprites[entity].b      = b;
+    reg->sprites[entity].a      = a;
+    reg->sprites[entity].width  = width;
+    reg->sprites[entity].height = height;
+}

@@ -13,6 +13,7 @@ typedef enum
     COMP_VELOCITY    = 1 << 1,
     COMP_COLLIDER    = 1 << 2,
     COMP_PLAYERINPUT = 1 << 3,
+    COMP_SPRITE      = 1 << 4,
 } ComponentType;
 
 typedef struct
@@ -41,6 +42,13 @@ typedef struct
     bool jump;
 } PlayerInput;
 
+typedef struct
+{
+    uint8_t r, g, b, a;
+    float width;
+    float height;
+} Sprite;
+
 typedef uint32_t Entity;
 
 typedef struct
@@ -52,6 +60,7 @@ typedef struct
     Velocity velocities[MAX_ENTITIES];
     Collider colliders[MAX_ENTITIES];
     PlayerInput inputs[MAX_ENTITIES];
+    Sprite sprites[MAX_ENTITIES];
 } Registry;
 
 void Registry_Init(Registry* registry);
@@ -61,5 +70,6 @@ void Registry_AddTransform(Registry* reg, Entity entity, float x, float y);
 void Registry_AddVelocity(Registry* reg, Entity entity, float dx, float dy);
 void Registry_AddCollider(Registry* reg, Entity entity, float w, float h);
 void Registry_AddPlayerInput(Registry* reg, Entity entity);
+void Registry_AddSprite(Registry* reg, Entity entity, float r, float g, float b, float a, float width, float height);
 
 #endif // !REGISTRY_H
