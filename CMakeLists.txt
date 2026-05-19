@@ -11,6 +11,7 @@ include_directories(src)
 set(SOURCES
     src/engine/engine.c
     src/engine/registry.c
+    src/engine/systems.c
     src/game/main.c
 )
 
