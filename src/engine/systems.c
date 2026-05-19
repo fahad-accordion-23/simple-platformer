@@ -1,6 +1,6 @@
 #include "systems.h"
 
-#define ACCELERATION_GRAVITY -1000.0f
+#define ACCELERATION_GRAVITY 1000.0f
 
 void System_Movement(Registry* reg, float dt)
 {
