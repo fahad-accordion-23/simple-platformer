@@ -1,0 +1,42 @@
+---
+# Based on the official LLVM/C++ style guide
+BasedOnStyle: LLVM
+Language: Cpp
+
+# Tab and Indentation Configuration
+UseTab: Never
+IndentWidth: 4
+TabWidth: 4
+ContinuationIndentWidth: 4
+
+# Braces Configuration (Breaking before braces everywhere)
+BreakBeforeBraces: Allman
+
+# Pointer Alignment Style (C++ Style: int* ptr;)
+PointerAlignment: Left
+
+# General Cleanliness & Layout Modifications
+ColumnLimit: 120
+AccessModifierOffset: -4
+AllowShortBlocksOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+
+# Space Configurations
+SpaceAfterCStyleCast: true
+SpaceBeforeAssignmentOperators: true
+SpaceBeforeParens: ControlStatements
+
+# Keep includes clean and sorted alphabetically
+SortIncludes: CaseSensitive
+
+# Align consecutive assignments (equals signs)
+AlignConsecutiveAssignments:
+  Enabled: true
+  AcrossEmptyLines: false
+  AcrossComments: false
+
+# Add spaces inside braced lists, forcing { 1, 2, 3 } instead of {1, 2, 3}
+SpacesInContainerLiterals: true
+Cpp11BracedListStyle: false
